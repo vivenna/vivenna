@@ -1,0 +1,97 @@
+/* Referenz-Bausteine für Unterseiten (Entwürfe) – ergänzt css/startseite-entwurf.css */
+
+/* Kleiner Beleg-Link unter einem Leistungsmerkmal */
+.rf-proof { display: inline-flex; align-items: center; gap: .4rem; margin-top: .45rem; padding: .2rem .6rem .2rem .3rem;
+    border-radius: 999px; background: var(--blue-050); color: var(--blue-deep); font-size: .82rem; font-weight: 600; text-decoration: none; }
+.rf-proof img { width: 20px; height: 20px; border-radius: 50%; object-fit: cover; object-position: left top; background: #fff; }
+@media (hover: hover) { .rf-proof:hover { background: var(--blue-100); } }
+.checklist .rf-proof { display: flex; width: fit-content; }
+.card .rf-proof { margin-top: .9rem; }
+
+/* Hervorgehobene Referenz auf hellem Grund (Fachrichtungsseiten) */
+.rf-feature { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 960px) { .rf-feature { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 4rem; } }
+.rf-feature .sr-compo__desk { border: 1px solid var(--line); box-shadow: 0 34px 70px -38px rgba(11, 15, 19, .45); }
+.rf-feature .sr-compo__phone { box-shadow: 0 24px 50px -22px rgba(11, 15, 19, .55); }
+.rf-feature h3 { font-size: clamp(1.45rem, 2.4vw, 1.9rem); margin: .4rem 0 .75rem; }
+.rf-feature p { color: var(--ink-soft); }
+.rf-feature .checklist { margin: 1.1rem 0 1.5rem; }
+.rf-feature__links { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+.rf-feature__links a:not(.btn) { font-weight: 700; color: var(--blue); text-decoration: none; }
+@media (hover: hover) { .rf-feature__links a:not(.btn):hover { text-decoration: underline; } }
+
+.rf-more { display: grid; gap: 1rem; margin-top: 2.75rem; }
+@media (min-width: 720px) { .rf-more { grid-template-columns: 1fr 1fr; gap: 1.25rem; } }
+.rf-more__title { grid-column: 1 / -1; margin: 0; font-size: .82rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.rf-mini { display: grid; grid-template-columns: 40% 1fr; align-items: center; gap: 1.1rem; padding: .9rem; border: 1px solid var(--line);
+    border-radius: var(--radius); background: #fff; color: var(--ink); text-decoration: none; transition: border-color .2s, box-shadow .2s; }
+@media (hover: hover) { .rf-mini:hover { border-color: var(--blue-100); box-shadow: var(--shadow-md); } }
+.rf-mini img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 8px; border: 1px solid var(--line); }
+.rf-mini strong { display: block; line-height: 1.3; }
+.rf-mini span { display: block; margin-top: .2rem; color: var(--muted); font-size: .9rem; }
+.rf-mini em { display: inline-block; margin-top: .5rem; font-style: normal; font-weight: 700; color: var(--blue); font-size: .9rem; }
+
+/* Zwei gleichwertige Referenzen nebeneinander */
+.rf-pair { display: grid; gap: 1.5rem; }
+@media (min-width: 860px) { .rf-pair { grid-template-columns: 1fr 1fr; gap: 2rem; } }
+.rf-pair .ref-card__media { aspect-ratio: 16 / 10; }
+.rf-pair .ref-card__body h3 { margin-bottom: .35rem; }
+.rf-pair .checklist { margin: .6rem 0 0; }
+.rf-pair .checklist li { padding: .3rem 0; }
+
+/* "Was Ihre Praxis davon übernehmen kann" (Zahnarzt) */
+.rf-ideas { display: grid; gap: 1.25rem; }
+@media (min-width: 900px) { .rf-ideas { grid-template-columns: repeat(3, 1fr); } }
+.rf-idea { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+.rf-idea__shot { display: block; aspect-ratio: 16 / 10; overflow: hidden; border-bottom: 1px solid var(--line); background: var(--bg-soft); }
+.rf-idea__shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.rf-idea__body { display: flex; flex-direction: column; gap: .35rem; flex: 1; padding: 1.25rem 1.35rem 1.4rem; }
+.rf-idea__body h3 { margin: 0 0 .25rem; font-size: 1.15rem; }
+.rf-idea__body p { margin: 0; color: var(--ink-soft); }
+.rf-idea__zahn { margin-top: .6rem !important; padding: .7rem .85rem; border-radius: 10px; background: var(--blue-050); color: var(--ink) !important; font-size: .95rem; }
+.rf-idea__zahn strong { color: var(--blue-deep); }
+.rf-idea__link { margin-top: auto; padding-top: .9rem; font-weight: 700; color: var(--blue); text-decoration: none; }
+@media (hover: hover) { .rf-idea__link:hover { text-decoration: underline; } }
+
+/* Ergebnis-Band (Leistungen) */
+.rf-result { margin-top: 3rem; padding: 1.5rem; border-radius: var(--radius-lg); background: var(--bg-soft); border: 1px solid var(--line); }
+@media (min-width: 900px) { .rf-result { padding: 2rem 2.25rem; } }
+.rf-result .sr-strip__head { margin-bottom: 1.25rem; }
+
+/* Kontakt-Seitenleiste */
+.rf-side-refs h3 { margin-bottom: .35rem; }
+.rf-side-refs > p { color: var(--muted); font-size: .95rem; }
+.rf-side-list { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .65rem; }
+.rf-side-list a { display: grid; grid-template-columns: 84px 1fr; align-items: center; gap: .85rem; padding: .45rem; margin: 0 -.45rem;
+    border-radius: 10px; color: var(--ink); text-decoration: none; transition: background-color .2s; }
+@media (hover: hover) { .rf-side-list a:hover { background: var(--bg-soft); } }
+.rf-side-list img { width: 84px; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 6px; border: 1px solid var(--line); }
+.rf-side-list strong { display: block; font-size: .95rem; line-height: 1.3; }
+.rf-side-list span { display: block; color: var(--muted); font-size: .84rem; }
+.rf-side-refs .rf-side-all { display: inline-block; margin-top: .9rem; font-weight: 700; color: var(--blue); text-decoration: none; }
+
+/* Beispiel-Box in Ratgeber-Artikeln */
+.rf-example { display: grid; gap: 1rem; margin: 1rem 0 .25rem; padding: .9rem; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-soft); }
+@media (min-width: 640px) { .rf-example { grid-template-columns: 190px 1fr; align-items: center; gap: 1.25rem; } }
+.rf-example__shot { display: block; overflow: hidden; border-radius: 8px; border: 1px solid var(--line); background: #fff; aspect-ratio: 4 / 3; }
+.rf-example__shot img { width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+.rf-example__label { display: block; margin-bottom: .2rem; font-size: .76rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--blue); }
+.rf-example p { margin: 0; font-size: .95rem; color: var(--ink-soft); }
+.rf-example a { font-weight: 700; color: var(--blue); }
+
+/* Danke-Seite */
+.rf-wait { margin-top: 2.5rem; text-align: left; }
+.rf-wait .sr-strip__head { justify-content: center; text-align: center; }
+
+/* Leiste mit nur zwei Referenzen (Augenarzt) */
+@media (min-width: 720px) { .sr-strip__grid--2 { grid-template-columns: repeat(2, 1fr); max-width: 760px; } }
+
+/* Interne Übersicht aller Entwürfe */
+.ue-list { display: grid; gap: .75rem; margin: 1rem 0 2.5rem; }
+@media (min-width: 720px) { .ue-list { grid-template-columns: 1fr 1fr; } }
+.ue-item { display: block; padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff;
+    color: var(--ink); text-decoration: none; transition: border-color .2s, box-shadow .2s; }
+@media (hover: hover) { .ue-item:hover { border-color: var(--blue); box-shadow: var(--shadow-md); } }
+.ue-item strong { display: block; }
+.ue-item span { display: block; margin-top: .2rem; color: var(--muted); font-size: .92rem; }
+.ue-item--live { background: var(--bg-soft); border-style: dashed; }

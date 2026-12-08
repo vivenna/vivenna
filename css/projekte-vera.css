@@ -1,0 +1,212 @@
+/* Projekte: originalgetreue Nachbildung der Startseite
+   Augenarztpraxis Dr. med. Vera Christoph (augenarztpraxis-schleswig.de).
+   Werte aus der Original-Stildatei, alles auf #vera-demo-section begrenzt. */
+
+@font-face {
+    font-family: "Atkinson Hyperlegible Next";
+    src: url("/assets/referenzen/vera-christoph/atkinson-hyperlegible-next-latin-wght-normal.woff2") format("woff2");
+    font-weight: 200 800;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Literata";
+    src: url("/assets/referenzen/vera-christoph/literata-latin-wght-normal.woff2") format("woff2");
+    font-weight: 200 900;
+    font-display: swap;
+}
+
+#vera-demo-section {
+    --weiss: #ffffff; --tinte: #17282d; --leise: #4c5d62; --petrol: #14505e; --tief: #0e3a44;
+    --wasser: #2f7f88; --wasser-hell: #e6f0ef; --schilf: #f6f2ea; --schilf-linie: #d9cfbd;
+    --linie: #cad9d8; --backstein: #a2472a;
+    --schrift: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --schrift-titel: "Literata", Georgia, "Times New Roman", serif;
+    --fs-min: 1.125rem; --fs-text: 1.1875rem; --fs-gross: 1.3125rem;
+    --fs-h1: clamp(2.125rem, 1.55rem + 2.7vw, 3.5rem);
+    --a1: .5rem; --a2: 1rem; --a3: 1.5rem; --a4: 2rem; --a5: 3rem; --a6: 4rem; --a7: 6rem; --a8: 8rem;
+    --rand: clamp(1.25rem, 5vw, 4rem); --breite: 72rem;
+    --radius: .5rem; --radius-gross: .875rem;
+    z-index: 25; isolation: isolate; overflow: hidden;
+    background: var(--weiss); color: var(--tinte);
+    font-family: var(--schrift); font-size: var(--fs-text); line-height: 1.65;
+    text-align: left; letter-spacing: normal; -webkit-font-smoothing: antialiased;
+}
+@media (min-width: 48em) {
+    #vera-demo-section { --fs-text: 1.25rem; --fs-gross: 1.4375rem; }
+}
+#vera-demo-section :where(*, *::before, *::after) { box-sizing: border-box; }
+#vera-demo-section :where(p) { margin: 0 0 1.25rem; }
+#vera-demo-section :where(p:last-child) { margin-bottom: 0; }
+#vera-demo-section :where(h1, h2, h3) {
+    font-family: var(--schrift-titel); font-weight: 600; color: var(--tief);
+    line-height: 1.2; margin: 0 0 var(--a3); text-wrap: balance; letter-spacing: normal;
+}
+#vera-demo-section :where(svg, img) { display: block; max-width: 100%; }
+#vera-demo-section .icon { width: 1.5rem; height: 1.5rem; flex: none; }
+#vera-demo-section .vd-rahmen { width: min(100% - 2 * var(--rand), var(--breite)); margin-inline: auto; }
+#vera-demo-section .vd-ziffern { font-family: var(--schrift-titel); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+
+/* Kopf */
+#vera-demo-section .vd-kopf { background: var(--weiss); border-bottom: 1px solid var(--linie); }
+#vera-demo-section .vd-kopf__zeile { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem .5rem; padding-block: var(--a2); }
+#vera-demo-section .vd-marke { display: flex; flex: 1 1 0; min-width: 0; align-items: center; gap: .5rem; min-height: 2.75rem; }
+#vera-demo-section .vd-marke img { width: 2.375rem; height: auto; flex: none; }
+#vera-demo-section .vd-marke__name { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
+#vera-demo-section .vd-marke__praxis { font-family: var(--schrift-titel); font-weight: 600; font-size: var(--fs-min); color: var(--tief); }
+#vera-demo-section .vd-marke__fach { font-size: var(--fs-min); color: var(--leise); }
+#vera-demo-section .vd-menue {
+    display: inline-flex; flex: none; flex-direction: column; align-items: center; justify-content: center; gap: .1rem;
+    min-height: 3.5rem; min-width: 3.5rem; padding: .3rem .5rem; border: 2px solid var(--linie); border-radius: var(--radius);
+    color: var(--tief); font-size: var(--fs-min); font-weight: 700; line-height: 1.1;
+}
+#vera-demo-section .vd-aktionen { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .5rem; width: 100%; }
+#vera-demo-section .vd-tel-lang { display: none; }
+#vera-demo-section .vd-termin .icon { display: none; }
+
+#vera-demo-section .vd-knopf {
+    display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 3.25rem;
+    padding: .7rem .75rem; border: 2px solid var(--petrol); border-radius: var(--radius);
+    font-weight: 700; line-height: 1.25; text-align: center; white-space: nowrap;
+}
+#vera-demo-section .vd-knopf--voll { background: var(--petrol); color: var(--weiss); }
+#vera-demo-section .vd-knopf--rand { background: var(--weiss); color: var(--petrol); border-color: var(--linie); }
+#vera-demo-section .vd-knopf--gross {
+    min-height: 3.75rem; padding: .9rem 1.9rem; font-size: var(--fs-gross);
+    box-shadow: 0 10px 24px -10px rgba(14, 58, 68, .55);
+}
+#vera-demo-section .vd-knopf--tel { font-family: var(--schrift-titel); padding-inline: 1.35rem; }
+
+#vera-demo-section .vd-nav { display: none; background: var(--weiss); }
+#vera-demo-section .vd-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--a4); }
+#vera-demo-section .vd-nav span {
+    position: relative; display: flex; align-items: center; min-height: 3.5rem; padding: .5rem 0;
+    margin-bottom: -1px; color: var(--tinte); font-weight: 600;
+}
+#vera-demo-section .vd-nav .ist-aktiv { color: var(--tief); font-weight: 700; }
+#vera-demo-section .vd-nav .ist-aktiv::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--petrol); }
+
+/* Held */
+#vera-demo-section .vd-held { padding-top: clamp(3.5rem, 2rem + 5vw, 7rem); overflow: hidden; }
+#vera-demo-section .vd-held__raster { display: grid; gap: var(--a6); }
+#vera-demo-section .vd-dachzeile {
+    display: flex; align-items: center; gap: .75rem; margin: 0 0 var(--a3);
+    color: var(--leise); font-size: var(--fs-min); font-weight: 700; letter-spacing: .04em;
+}
+#vera-demo-section .vd-dachzeile::before {
+    content: ""; flex: none; width: 1.75rem; height: .75rem;
+    background:
+        linear-gradient(var(--wasser) 0 0) 0 0 / 100% 2px,
+        linear-gradient(var(--wasser) 0 0) 0 50% / 64% 2px,
+        linear-gradient(var(--wasser) 0 0) 0 100% / 32% 2px;
+    background-repeat: no-repeat;
+}
+#vera-demo-section .vd-held .demo-h1 {
+    font-family: var(--schrift-titel); font-weight: 600; color: var(--tief); line-height: 1.2; text-wrap: balance;
+    font-size: var(--fs-h1); letter-spacing: -.01em; margin: 0 0 var(--a4);
+}
+#vera-demo-section .vd-einleitung { font-size: var(--fs-gross); line-height: 1.6; }
+#vera-demo-section .vd-knopfreihe { display: flex; flex-wrap: wrap; gap: var(--a2); margin-top: var(--a5); }
+#vera-demo-section .vd-hinweis { margin: var(--a2) 0 0; color: var(--leise); }
+
+/* Auf einen Blick */
+#vera-demo-section .vd-blick { padding: var(--a4) var(--a3); background: var(--schilf); border-radius: var(--radius-gross); }
+#vera-demo-section .vd-blick__titel { font-family: var(--schrift-titel); font-weight: 600; color: var(--tief); line-height: 1.2; font-size: 1.3125rem; margin: 0 0 var(--a4); }
+#vera-demo-section .vd-blick__teil + .vd-blick__teil { margin-top: var(--a4); padding-top: var(--a4); border-top: 1px solid var(--schilf-linie); }
+#vera-demo-section .vd-blick__h {
+    display: flex; align-items: center; gap: .6rem; margin: 0 0 var(--a2);
+    font-family: var(--schrift); font-size: var(--fs-text); font-weight: 700; color: var(--leise);
+}
+#vera-demo-section .vd-blick__h .icon { color: var(--petrol); }
+#vera-demo-section .vd-zeiten { width: 100%; border-collapse: collapse; }
+#vera-demo-section .vd-zeiten th, #vera-demo-section .vd-zeiten td { text-align: left; vertical-align: top; padding: .6rem 0; }
+#vera-demo-section .vd-zeiten th { font-weight: 700; padding-right: var(--a2); }
+#vera-demo-section .vd-zeiten td { text-align: right; font-family: var(--schrift-titel); font-weight: 500; white-space: nowrap; }
+#vera-demo-section .vd-zeiten tr + tr > * { border-top: 1px solid var(--schilf-linie); }
+#vera-demo-section .vd-zeiten tr.ist-heute th { box-shadow: inset 2px 0 0 var(--petrol); padding-left: .75rem; }
+#vera-demo-section .vd-heute {
+    display: none; margin-left: .4rem; padding: 0 .5rem; border-radius: 999px; border: 1px solid currentColor;
+    color: var(--petrol); font-size: var(--fs-min); font-weight: 700; line-height: 1.5;
+}
+#vera-demo-section .ist-heute .vd-heute { display: inline-block; }
+#vera-demo-section .vd-akut { margin: var(--a2) 0 0; padding: var(--a1) var(--a2); background: var(--wasser-hell); border-radius: var(--radius); color: var(--tief); }
+#vera-demo-section .vd-zusatz { margin: var(--a1) 0 0; font-weight: 700; color: var(--leise); }
+#vera-demo-section address { font-style: normal; }
+#vera-demo-section .vd-warnung { display: flex; gap: .6rem; margin: var(--a2) 0 0; padding-left: .75rem; border-left: 2px solid var(--backstein); }
+#vera-demo-section .vd-warnung .icon { color: var(--backstein); margin-top: .1rem; }
+#vera-demo-section .vd-warnung u { color: var(--petrol); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+
+#vera-demo-section .vd-horizont {
+    width: 100%; height: 7.5rem; object-fit: cover; object-position: 30% 100%; margin-top: var(--a7);
+}
+
+/* Live-Button im Stil der Praxis */
+#vera-demo-section .vera-live-btn {
+    position: absolute; right: clamp(20px, 5vw, 64px); bottom: clamp(16px, 3vw, 32px); z-index: 10;
+    display: inline-flex; align-items: center; gap: .6rem; min-height: 3.25rem; padding: .7rem 1.35rem;
+    background: var(--petrol); color: var(--weiss); border: 2px solid var(--petrol); border-radius: var(--radius);
+    font-family: var(--schrift); font-size: 1.125rem; font-weight: 700; text-decoration: none;
+    box-shadow: 0 10px 24px -10px rgba(14, 58, 68, .55);
+    transition: background-color .2s, border-color .2s;
+}
+#vera-demo-section .vera-live-btn:hover, #vera-demo-section .vera-live-btn:focus-visible { background: var(--tief); border-color: var(--tief); }
+#vera-demo-section .vera-live-btn svg { width: 1.25rem; height: 1.25rem; }
+
+@media (min-width: 37.5em) {
+    #vera-demo-section .vd-aktionen { width: auto; flex: 1 1 100%; grid-template-columns: auto auto; justify-content: start; }
+    #vera-demo-section .vd-termin .icon { display: block; }
+    #vera-demo-section .vd-kopf__zeile { column-gap: var(--a2); }
+    #vera-demo-section .vd-marke { gap: .75rem; }
+    #vera-demo-section .vd-marke img { width: 3.25rem; }
+    #vera-demo-section .vd-marke__praxis { font-size: 1.1875rem; }
+    #vera-demo-section .vd-horizont { height: 9rem; }
+}
+@media (min-width: 48em) {
+    #vera-demo-section .vd-marke img { width: 4rem; }
+    #vera-demo-section .vd-marke__praxis { font-size: 1.375rem; }
+    #vera-demo-section .vd-blick { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--a6); padding: var(--a5) var(--a4); }
+    #vera-demo-section .vd-blick__titel { grid-column: 1 / -1; }
+    #vera-demo-section .vd-blick__teil + .vd-blick__teil { margin-top: 0; padding-top: 0; border-top: 0; }
+    #vera-demo-section .vd-horizont { height: 11rem; object-position: 50% 100%; }
+}
+@media (min-width: 64em) {
+    #vera-demo-section .vd-menue { display: none; }
+    #vera-demo-section .vd-kopf__zeile { flex-wrap: nowrap; padding-block: var(--a4); }
+    #vera-demo-section .vd-aktionen { flex: none; display: flex; align-items: center; gap: var(--a2); }
+    #vera-demo-section .vd-tel-kurz { display: none; }
+    #vera-demo-section .vd-tel-lang { display: inline; font-family: var(--schrift-titel); }
+    #vera-demo-section .vd-telefon { border-color: transparent; font-size: var(--fs-gross); padding-inline: .5rem; }
+    #vera-demo-section .vd-termin { padding-inline: 1.35rem; }
+    #vera-demo-section .vd-nav { display: block; }
+    #vera-demo-section .vd-held__raster { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--a8); align-items: start; }
+    #vera-demo-section .vd-held__text { padding-top: var(--a4); }
+    #vera-demo-section .vd-blick { display: block; }
+    #vera-demo-section .vd-blick__teil + .vd-blick__teil { margin-top: var(--a4); padding-top: var(--a4); border-top: 1px solid var(--schilf-linie); }
+    #vera-demo-section .vd-horizont { height: 13.75rem; margin-top: var(--a8); }
+}
+@media (min-width: 80em) {
+    #vera-demo-section .vd-held .demo-h1 { font-size: 3.75rem; }
+}
+@media (max-width: 47.99em) {
+    /* Unter dem Hero ist auf dem Handy der Live-Button sonst von der Blick-Karte verdeckt */
+    #vera-demo-section .vd-held { padding-bottom: 5.5rem; }
+    #vera-demo-section .vera-live-btn { left: var(--rand); right: auto; }
+}
+
+/* Einordnung in den Launch-Ablauf (wie Bazara/Nahla in css/projekte.css) */
+#vera-demo-section {
+    width: 100vw; position: relative; transform-origin: 50% 0;
+    margin-left: calc(-1 * (var(--body-pad-x, 2rem)));
+    margin-right: calc(-1 * (var(--body-pad-x, 2rem)));
+}
+
+/* Signet im Intro: Bildmarke + Namenszug wie im Praxiskopf */
+.mark--vera { flex-direction: row; gap: clamp(14px, 2.2vw, 28px); text-align: left; }
+.mark--vera img { width: clamp(84px, 11vw, 150px); height: auto; display: block; }
+.mark--vera .mark__name { display: flex; flex-direction: column; line-height: 1.15; }
+.mark--vera .mark__praxis { font-family: "Literata", Georgia, serif; font-weight: 600; color: #0e3a44; font-size: clamp(24px, 3.6vw, 46px); }
+.mark--vera .mark__fach { font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif; color: #4c5d62; font-size: clamp(15px, 1.8vw, 23px); margin-top: .3em; }
+
+/* Drei Karten im Überblick */
+@media (min-width: 720px) and (max-width: 999px) {
+    .projekte-ueberblick { grid-template-columns: 1fr; }
+}
