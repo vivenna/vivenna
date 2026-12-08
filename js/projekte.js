@@ -55,12 +55,6 @@
     updateSticky();
 })();
 
-/* Vera-Demo: heutigen Wochentag in den Sprechzeiten markieren – wie auf der Live-Website */
-(function () {
-    var row = document.querySelector('#vera-demo-section .vd-zeiten tr[data-tag="' + new Date().getDay() + '"]');
-    if (row) row.classList.add('ist-heute');
-})();
-
 /* ==================================================================
    Browser-Launch: Beim Hereinscrollen wird die jeweilige Demo-Sektion
    verkleinert dargestellt und von einer Browserleiste eingerahmt. Die
@@ -91,11 +85,6 @@
             el: document.getElementById('nahla-demo-section'),
             url: 'augenpraxis-mitte.de',
             tab: 'Augenarztpraxis Nahla Al-Asbahi', fav: '#4b79ce', accent: '#4b79ce'
-        },
-        {
-            el: document.getElementById('vera-demo-section'),
-            url: 'augenarztpraxis-schleswig.de',
-            tab: 'Dr. med. Vera Christoph – Augenärztin in Schleswig', fav: '#14505e', accent: '#14505e'
         }
     ].filter(function (i) { return !!i.el; });
     if (!items.length) return;
