@@ -92,3 +92,19 @@
 @media (prefers-reduced-motion: reduce) {
     .rf-tile__desk, .rf-tile__phone { transition: none; }
 }
+
+/* Schmale Bildschirme: kompakte Karten untereinander mit dem Handy-Screenshot statt winziger Desktop-Bilder */
+@media (max-width: 859px) {
+    .rf-tiles { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); gap: .85rem; margin: 0; padding: 0; overflow: visible; }
+    .rf-tile { flex-direction: row; align-items: stretch; }
+    .rf-tile__stage { flex: none; width: 116px; aspect-ratio: auto; min-height: 142px; }
+    .rf-tile__desk { display: none; }
+    .rf-tile__phone { right: auto; left: 24px; top: 18px; width: 68px; border-radius: 14px; }
+    .rf-tile__phone img { border-radius: 11px; }
+    .rf-tile__stage:hover .rf-tile__phone { transform: none; }
+    .rf-tile__new { top: 8px; right: auto; left: 8px; padding: .1rem .45rem; font-size: .62rem; }
+    .rf-tile__info { flex: 1; min-width: 0; flex-direction: column; align-items: flex-start; justify-content: center; gap: .75rem; padding: 1rem 1.1rem; border-top: 0; border-left: 1px solid var(--line); }
+    .rf-tile__info h3 { font-size: 1.05rem; }
+    .rf-tile__live { padding: .5rem 1.05rem; }
+    .rf-showcase__more { margin-top: 1.25rem; }
+}
