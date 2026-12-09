@@ -899,7 +899,9 @@ body.has-sticky-cta { padding-bottom: 0; }
 .article-more h2 { font-size: 1.5rem; margin-bottom: 1.5rem; }
 .topic-card { display: flex; flex-direction: column; }
 .topic-card h3 { margin-top: 0; line-height: 1.45; }
-.ratgeber-topics { padding-bottom: 6rem; }
+/* Doppelte Klasse: sonst überstimmt .section--tight (steht weiter unten) den Abstand zum Footer */
+.ratgeber-topics.section--tight { padding-bottom: 5rem; }
+@media (min-width: 900px) { .ratgeber-topics.section--tight { padding-bottom: 7rem; } }
 .topic-card__head { display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1rem; }
 .topic-card__head .icon-tile { margin-bottom: 0; }
 .topic-card__meta {
@@ -992,3 +994,28 @@ body.has-sticky-cta { padding-bottom: 0; }
     .brand img { height: 2.7rem; }
     .brand span { font-size: 1.5rem; }
 }
+
+/* ---------------------------------------------------------------
+   Formular: optionale Angaben eingeklappt (kuerzeres Formular, besonders am Handy)
+   --------------------------------------------------------------- */
+.form-more { border-top: 1px solid var(--line); padding-top: 0.25rem; }
+.form-more > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 0.6rem; min-height: 44px; font-weight: 700; font-size: 0.95rem; color: var(--blue-dark); border-radius: 8px; }
+.form-more > summary::-webkit-details-marker { display: none; }
+.form-more > summary::before { content: "+"; display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--blue-050); color: var(--blue-dark); font-size: 1.1rem; line-height: 1; font-weight: 700; flex: none; }
+.form-more[open] > summary::before { content: "–"; }
+.form-more > summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.form-more > summary .optional { font-weight: 500; color: var(--muted); }
+.form-more__body { display: grid; gap: 1.1rem; padding: 0.5rem 0 0.25rem; }
+.form-call { font-size: 0.92rem; color: var(--muted); margin: 0.5rem 0 0; text-align: center; }
+.form-call a { font-weight: 700; color: var(--blue-dark); white-space: nowrap; }
+
+/* Leistungen: Knopf im Seitenkopf; Projekte: Zwischen-CTA; Ratgeber: CTA am Artikelende */
+.page-hero__ctas { margin-top: 1.5rem; }
+.pf-cases__cta { margin-top: 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; padding: 1.5rem 1.25rem; border-radius: var(--radius-lg); background: var(--blue-050); border: 1px solid var(--blue-100); }
+.pf-cases__cta p { margin: 0; font-weight: 700; color: var(--ink); max-width: 36em; }
+@media (min-width: 720px) { .pf-cases__cta { flex-direction: row; justify-content: space-between; text-align: left; padding: 1.5rem 2rem; } }
+.article-cta-wrap { padding-bottom: 0; }
+.article-cta { display: flex; flex-direction: column; gap: 1.25rem; align-items: flex-start; padding: 1.75rem 1.5rem; border-radius: var(--radius-lg); background: var(--blue-050); border: 1px solid var(--blue-100); }
+.article-cta p { margin: 0; color: var(--ink-soft); }
+.article-cta .article-cta__title { font-size: 1.25rem; font-weight: 800; color: var(--ink); margin-bottom: 0.35rem; }
+@media (min-width: 800px) { .article-cta { flex-direction: row; align-items: center; justify-content: space-between; padding: 2rem 2.5rem; gap: 2rem; } .article-cta .btn { flex: none; } }

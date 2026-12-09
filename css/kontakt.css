@@ -1,0 +1,31 @@
+/* Kontakt: mehr Luft im Formular, Seitenspalte ohne Kästen */
+.kt-section { padding-top: 3rem; padding-bottom: 4rem; }
+.kt-layout { gap: 2.5rem; }
+.kt-layout .contact-form-sub { margin-bottom: 2rem; }
+.kt-layout .form-grid { row-gap: 1.5rem; column-gap: 1.25rem; }
+.kt-layout .contact-side { gap: 0; align-content: start; }
+.kt-layout .contact-side > .card { padding: 2rem 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; box-shadow: none; }
+.kt-layout .contact-side > .card:hover { transform: none; box-shadow: none; }
+@media (min-width: 960px) {
+    .kt-layout { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 4.5rem; }
+    .kt-layout .contact-side > .card:first-child { padding-top: .75rem; border-top: 0; }
+}
+@media (max-width: 640px) {
+    /* Auf dem Handy nutzt das Formular die volle Breite statt in einem Kasten zu sitzen */
+    .kt-layout .form-card { padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+}
+
+/* Kontakt: Referenzen als eigener, ruhiger Abschnitt */
+.kt-refs__grid { display: grid; gap: 1.25rem; }
+@media (min-width: 860px) { .kt-refs__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; } }
+.kt-ref { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; color: var(--ink);
+    text-decoration: none; transition: transform .2s, box-shadow .2s; }
+@media (hover: hover) { .kt-ref:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); color: var(--ink); } }
+.kt-ref__shot { display: block; aspect-ratio: 16 / 10; overflow: hidden; border-bottom: 1px solid var(--line); background: var(--bg-soft); }
+.kt-ref__shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.kt-ref__text { display: block; padding: 1.1rem 1.25rem 1.25rem; }
+.kt-ref__text strong { display: block; font-size: 1.08rem; line-height: 1.35; }
+.kt-ref__text span { display: block; margin-top: .2rem; color: var(--muted); font-size: .92rem; }
+.kt-ref__text em { display: inline-block; margin-top: .7rem; color: var(--blue); font-style: normal; font-weight: 700; }
+.kt-refs__more { margin: 2rem 0 0; text-align: center; }
+.kt-refs__more a { color: var(--blue); font-weight: 700; text-decoration: none; }

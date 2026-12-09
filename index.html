@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="/js/tracking.js?v=1"></script>
+    <script src="/js/tracking.js?v=2"></script>
     <title>Arztpraxis-Website erstellen lassen – Design kostenlos | vivenna</title>
     <meta name="description" content="Arztpraxis-Website erstellen lassen: Wir gestalten Ihr komplettes Design kostenlos – Sie entscheiden erst danach. Webagentur für Arztpraxen aus Berlin.">
     <meta name="author" content="vivenna">
@@ -20,7 +20,8 @@
     <meta name="twitter:image" content="https://vivenna-it.de/assets/logo.webp">
     <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96">
     <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
-    <link rel="stylesheet" href="/css/site.css?v=16">
+    <link rel="stylesheet" href="/css/site.css?v=18">
+    <link rel="stylesheet" href="/css/startseite.css?v=2">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -51,27 +52,50 @@
             {
                 "@type": "Question",
                 "name": "Ist das Website-Design wirklich kostenlos?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Ja. Das visuelle Design Ihrer Praxis-Website erstellen wir vollständig kostenlos mit Programmen wie Figma oder Canva. Erst wenn Sie sich danach bewusst für die technische Umsetzung entscheiden und einen Vertrag unterschreiben, entstehen Kosten." }
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Ja. Das visuelle Design Ihrer Praxis-Website erstellen wir vollständig kostenlos mit Programmen wie Figma oder Canva. Erst wenn Sie sich danach bewusst für die technische Umsetzung entscheiden und einen Vertrag unterschreiben, entstehen Kosten."
+                }
             },
             {
                 "@type": "Question",
                 "name": "Was bekomme ich genau: eine fertige Website?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Sie erhalten zunächst einen vollständigen Design-Entwurf Ihrer Website: alle wichtigen Seiten, mit Ihren Inhalten, Farben und Ihrem Logo. Das ist noch keine programmierte Website, sondern eine detailgetreue visuelle Vorschau. Die technische Umsetzung beauftragen Sie nur, wenn Sie das Design überzeugt." }
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Sie erhalten zunächst einen vollständigen Design-Entwurf Ihrer Website: alle wichtigen Seiten, mit Ihren Inhalten, Farben und Ihrem Logo. Das ist noch keine programmierte Website, sondern eine detailgetreue visuelle Vorschau. Die technische Umsetzung beauftragen Sie nur, wenn Sie das Design überzeugt."
+                }
             },
             {
                 "@type": "Question",
                 "name": "Was passiert, wenn mir das Design nicht gefällt?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Dann entstehen Ihnen keinerlei Kosten oder Verpflichtungen. Sie können das Angebot ohne Begründung ablehnen. Ein Vertrag wird erst geschlossen, wenn Sie sich aktiv für die Umsetzung entscheiden." }
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Dann entstehen Ihnen keinerlei Kosten oder Verpflichtungen. Sie können das Angebot ohne Begründung ablehnen. Ein Vertrag wird erst geschlossen, wenn Sie sich aktiv für die Umsetzung entscheiden."
+                }
             },
             {
                 "@type": "Question",
                 "name": "Warum bietet vivenna das Design kostenlos an?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Weil wir überzeugt sind, dass gute Arbeit für sich spricht. Statt Sie mit Verkaufsversprechen zu überzeugen, zeigen wir Ihnen das Ergebnis vorab. Wir gewinnen dadurch nur Kundinnen und Kunden, die wirklich zufrieden sind, davon leben wir langfristig." }
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Weil wir überzeugt sind, dass gute Arbeit für sich spricht. Statt Sie mit Verkaufsversprechen zu überzeugen, zeigen wir Ihnen das Ergebnis vorab. Wir gewinnen dadurch nur Kundinnen und Kunden, die wirklich zufrieden sind, davon leben wir langfristig."
+                }
             },
             {
                 "@type": "Question",
                 "name": "Wie läuft das 30-minütige Gespräch ab?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Sie stellen uns Ihre Praxis, Ihre Leistungen und Ihre Wünsche vor, telefonisch oder per Video, ganz wie Sie möchten. Auf dieser Basis gestalten wir anschließend Ihr Design. Das Gespräch ist kostenlos und unverbindlich." }
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Sie stellen uns Ihre Praxis, Ihre Leistungen und Ihre Wünsche vor, telefonisch oder per Video, ganz wie Sie möchten. Auf dieser Basis gestalten wir anschließend Ihr Design. Das Gespräch ist kostenlos und unverbindlich."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Was kostet die Umsetzung, wenn mir das Design gefällt?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Das hängt vom Umfang Ihrer Website ab. Sie erhalten vor der Entscheidung ein transparentes Festpreisangebot, ohne versteckte Kosten und ohne Abo-Zwang. So wissen Sie genau, worauf Sie sich einlassen."
+                }
             }
         ]
     }
@@ -127,31 +151,26 @@
                         <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>DSGVO-konform</li>
                     </ul>
                 </div>
-                <div class="mockup-wrap reveal">
-                    <div class="mockup" role="img" aria-label="Schematische Vorschau einer Praxis-Website">
-                        <div class="mockup__bar">
-                            <div class="mockup__dots"><i></i><i></i><i></i></div>
-                            <div class="mockup__url">ihre-praxis.de</div>
+                <div class="mockup-wrap" data-showcase>
+                    <div class="sr-hero-browser">
+                        <div class="sr-hero-browser__bar" aria-hidden="true">
+                            <div class="sr-hero-browser__dots"><i></i><i></i><i></i></div>
+                            <div class="sr-hero-browser__url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2" fill="none"/></svg><span data-showcase-url>augenarztpraxis-schleswig.de</span></div>
                         </div>
-                        <div class="mockup__body">
-                            <div class="mockup__nav">
-                                <div class="mockup__logo"></div>
-                                <div class="mockup__navlines"><i></i><i></i><i></i></div>
-                                <div class="mockup__navbtn"></div>
-                            </div>
-                            <div class="mockup__headline"></div>
-                            <div class="mockup__sub"></div>
-                            <div class="mockup__cards">
-                                <div class="mockup__card"><i class="icon"></i><i class="l1"></i><i class="l2"></i></div>
-                                <div class="mockup__card"><i class="icon"></i><i class="l1"></i><i class="l2"></i></div>
-                                <div class="mockup__card"><i class="icon"></i><i class="l1"></i><i class="l2"></i></div>
-                            </div>
+                        <div class="sr-hero-browser__screen">
+                            <img class="is-active" src="/assets/referenzen/vera-desktop.webp" width="1400" height="875" alt="Startseite der Augenarztpraxis Dr. med. Vera Christoph" fetchpriority="high" data-host="augenarztpraxis-schleswig.de" data-name="Dr. med. Vera Christoph" data-ort="Augenarztpraxis · Schleswig">
+                            <img src="/assets/referenzen/bazara-desktop.webp" width="1400" height="875" alt="Startseite der Hausarztpraxis Bazara" loading="lazy" decoding="async" data-host="hausarztpraxis-bazara.de" data-name="Hausarztpraxis Bazara" data-ort="Allgemeinmedizin · Berlin">
+                            <img src="/assets/referenzen/nahla-desktop.webp" width="1400" height="875" alt="Startseite der Augenarztpraxis Nahla Al-Asbahi" loading="lazy" decoding="async" data-host="augenpraxis-mitte.de" data-name="Nahla Al-Asbahi" data-ort="Augenarztpraxis · Berlin-Mitte">
                         </div>
                     </div>
-                    <span class="mockup__badge">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                        Design fertig in 3–5 Werktagen
-                    </span>
+                    <div class="sr-hero-caption">
+                        <p class="sr-hero-caption__text mb-0"><span><span class="sr-hero-caption__line">Live: <strong data-showcase-name>Dr. med. Vera Christoph</strong></span><span class="sr-hero-caption__line sr-hero-caption__line--sub" data-showcase-ort>Augenarztpraxis · Schleswig</span></span></p>
+                        <div class="sr-hero-dots">
+                            <button type="button" aria-label="Augenarztpraxis Dr. med. Vera Christoph zeigen" aria-current="true"><span><i></i></span></button>
+                            <button type="button" aria-label="Hausarztpraxis Bazara zeigen" aria-current="false"><span><i></i></span></button>
+                            <button type="button" aria-label="Augenarztpraxis Nahla Al-Asbahi zeigen" aria-current="false"><span><i></i></span></button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -163,6 +182,78 @@
                 <div class="fact"><strong>3–5 Tage</strong><span>bis zum fertigen Design</span></div>
                 <div class="fact"><strong>30 Min.</strong><span>Gespräch genügt als Grundlage</span></div>
                 <div class="fact"><strong>100&nbsp;%</strong><span>spezialisiert auf Arztpraxen</span></div>
+            </div>
+        </section>
+
+        <!-- Projekte-Showcase -->
+        <section class="section section--soft sr-show" aria-labelledby="sr-show-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Unsere Projekte</span>
+                    <h2 id="sr-show-title">So sehen Praxis&#8209;Websites von vivenna aus</h2>
+                    <p class="lead">Keine Mustervorlagen, sondern echte Websites für echte Praxen – alle heute live und jederzeit für Sie zu besuchen.</p>
+                </div>
+                <div class="sr-show__feature">
+                    <div class="sr-compo reveal">
+                        <div class="sr-compo__desk">
+                            <div class="sr-hero-browser__bar" aria-hidden="true">
+                                <div class="sr-hero-browser__dots"><i></i><i></i><i></i></div>
+                                <div class="sr-hero-browser__url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>augenarztpraxis-schleswig.de</span></div>
+                            </div>
+                            <img src="/assets/referenzen/vera-desktop.webp" width="1400" height="875" alt="Startseite der Augenarztpraxis Dr. med. Vera Christoph am Computer" loading="lazy" decoding="async">
+                        </div>
+                        <div class="sr-compo__phone"><img src="/assets/referenzen/vera-handy.webp" width="520" height="1126" alt="Dieselbe Website auf dem Smartphone" loading="lazy" decoding="async"></div>
+                    </div>
+                    <div>
+                        <span class="sr-show__badge">Neu · seit 2026 live</span>
+                        <h3>Augenarztpraxis Dr.&nbsp;med. Vera Christoph, Schleswig</h3>
+                        <p>Eine Augenarzt-Website muss mühelos lesbar sein, auch für schwache Augen. Genau darauf ist sie ausgelegt.</p>
+                        <ul class="sr-show__points">
+                            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Schrift für Menschen mit Sehschwäche, nirgends kleiner als 18&nbsp;px</span></li>
+                            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Termine online buchen – rund um die Uhr</span></li>
+                            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Eigene Illustration der Schlei statt Stockfotos</span></li>
+                        </ul>
+                        <div class="sr-show__links">
+                            <a class="btn btn--primary" href="/projekte/#vera-christoph">Projekt ansehen</a>
+                            <a href="https://augenarztpraxis-schleswig.de" target="_blank" rel="noopener noreferrer">Website öffnen ↗</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="sr-show__more">
+                    <a class="sr-mini reveal" href="/projekte/#bazara">
+                        <img src="/assets/referenzen/bazara-desktop.webp" width="1400" height="875" alt="Startseite der Hausarztpraxis Bazara" loading="lazy" decoding="async">
+                        <span><strong>Hausarztpraxis Bazara</strong><span>Berlin · zweisprachig DE/EN · Sprechzeiten &amp; Anfahrt auf einen Blick</span><em>Projekt ansehen →</em></span>
+                    </a>
+                    <a class="sr-mini reveal" href="/projekte/#nahla-al-asbahi">
+                        <img src="/assets/referenzen/nahla-desktop.webp" width="1400" height="875" alt="Startseite der Augenarztpraxis Nahla Al-Asbahi" loading="lazy" decoding="async">
+                        <span><strong>Augenarztpraxis Nahla Al-Asbahi</strong><span>Berlin-Mitte · ohne Praxisfotos gestaltet</span><em>Projekt ansehen →</em></span>
+                    </a>
+                </div>
+                <p class="sr-show__cta"><a class="btn btn--ghost" href="/projekte/">Alle Projekte live erleben</a></p>
+            </div>
+        </section>
+
+        <!-- Über uns / Vertrauen -->
+        <section class="section section--dark">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Über vivenna</span>
+                    <h2>Eine Berliner Agentur, die nur eines macht: Websites für Arztpraxen</h2>
+                </div>
+                <div class="grid grid--3">
+                    <div class="card card--dark card--flat reveal">
+                        <h3>Spezialisiert</h3>
+                        <p>Wir bauen ausschließlich Websites für Praxen. Wir kennen die Anforderungen an Datenschutz, Berufsrecht und Patientenkommunikation.</p>
+                    </div>
+                    <div class="card card--dark card--flat reveal">
+                        <h3>Persönlich</h3>
+                        <p>Sie sprechen direkt mit den Menschen, die Ihre Website gestalten und entwickeln: kein Callcenter, keine Warteschleife.</p>
+                    </div>
+                    <div class="card card--dark card--flat reveal">
+                        <h3>Bodenständig</h3>
+                        <p>Wir sind eine kleine Berliner Agentur mit klarer Haltung: ehrliche Beratung statt Verkaufsdruck, verständliche Sprache statt Fachchinesisch. So arbeiten wir seit dem ersten Tag.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -228,7 +319,7 @@
                     </div>
                 </div>
                 <div class="section-cta">
-                    <p class="availability"><span class="dot dot--offer" aria-hidden="true"></span>Da jedes Design mehrere Tage Handarbeit bedeutet, nehmen wir nur 5 neue Praxen pro Monat an. Aktuell sind noch Plätze frei.</p>
+                    <p class="availability"><span class="dot dot--offer" aria-hidden="true"></span>Da jedes Design mehrere Tage Handarbeit bedeutet, nehmen wir maximal 5 neue Praxen pro Monat an. Aktuell sind noch Plätze frei.</p>
                     <div>
                         <a href="#anfrage" class="btn btn--primary btn--lg">Jetzt Gesprächstermin sichern</a>
                     </div>
@@ -277,47 +368,6 @@
             </div>
         </section>
 
-        <!-- Referenzen -->
-        <section class="section section--soft">
-            <div class="container">
-                <div class="section-head">
-                    <span class="eyebrow">Referenzen</span>
-                    <h2>Praxen, die uns vertraut haben</h2>
-                    <p class="lead">Echte Projekte, echte Praxen: beide Websites sind live und können jederzeit besucht werden.</p>
-                </div>
-                <div class="grid grid--2">
-                    <article class="card ref-card reveal">
-                        <div class="ref-card__media">
-                            <img src="/assets/bazara-startseite.webp" width="1400" height="800" alt="Screenshot der Website der Hausarztpraxis Bazara" loading="lazy">
-                        </div>
-                        <div class="ref-card__body">
-                            <span class="ref-card__meta">Hausarztpraxis · Berlin</span>
-                            <h3>Hausarztpraxis Bazara</h3>
-                            <p>Moderne, patientenfreundliche Website mit klarer Struktur und digitaler Terminanfrage. Zweisprachig (DE/EN), vollständig DSGVO-konform.</p>
-                            <div class="ref-card__links">
-                                <a href="https://hausarztpraxis-bazara.de" target="_blank" rel="noopener noreferrer">Live-Website öffnen ↗</a>
-                                <a href="/projekte/">Demo ansehen</a>
-                            </div>
-                        </div>
-                    </article>
-                    <article class="card ref-card reveal">
-                        <div class="ref-card__media ref-card__media--pad">
-                            <img src="/assets/logo%20augenarztpraxis%20nahla.webp" width="602" height="539" alt="Logo der Augenarztpraxis Nahla Al-Asbahi" loading="lazy" decoding="async">
-                        </div>
-                        <div class="ref-card__body">
-                            <span class="ref-card__meta">Augenarztpraxis · Berlin-Mitte</span>
-                            <h3>Augenarztpraxis Nahla Al-Asbahi</h3>
-                            <p>Übersichtliche, zweisprachige Website mit Leistungsübersicht, Sprechzeiten und Online-Terminanfrage, klar und seriös gestaltet.</p>
-                            <div class="ref-card__links">
-                                <a href="https://augenpraxis-mitte.de" target="_blank" rel="noopener noreferrer">Live-Website öffnen ↗</a>
-                                <a href="/projekte/">Demo ansehen</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
         <!-- Warum kostenlos -->
         <section class="section">
             <div class="container">
@@ -330,39 +380,14 @@
                         <p>Das funktioniert für uns, weil die meisten Praxen vom Ergebnis überzeugt sind und weil wir nur Kundinnen und Kunden gewinnen wollen, die wirklich hinter ihrer Website stehen.</p>
                     </div>
                     <div class="offer-box reveal">
-                        <span class="offer-box__badge">Zeitlich begrenztes Angebot</span>
                         <p class="cta-title">Kostenloses Website-Design für Ihre Praxis</p>
                         <ul class="checklist">
                             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Komplettes Design in Figma / Canva</strong></div></li>
                             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Persönliche Präsentation des Ergebnisses</strong></div></li>
                             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Vertrag nur, wenn Sie umsetzen lassen</strong></div></li>
                         </ul>
-                        <p class="availability"><span class="dot" aria-hidden="true"></span>Nur 5 neue Praxen pro Monat</p>
+                        <p class="availability"><span class="dot" aria-hidden="true"></span>Maximal 5 neue Praxen pro Monat</p>
                         <a href="#anfrage" class="btn btn--primary btn--block btn--lg">Jetzt 30-Min-Gespräch anfragen</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Über uns / Vertrauen -->
-        <section class="section section--dark">
-            <div class="container">
-                <div class="section-head">
-                    <span class="eyebrow">Über vivenna</span>
-                    <h2>Eine Berliner Agentur, die nur eines macht: Websites für Arztpraxen</h2>
-                </div>
-                <div class="grid grid--3">
-                    <div class="card card--dark card--flat reveal">
-                        <h3>Spezialisiert</h3>
-                        <p>Wir bauen ausschließlich Websites für Praxen. Wir kennen die Anforderungen an Datenschutz, Berufsrecht und Patientenkommunikation.</p>
-                    </div>
-                    <div class="card card--dark card--flat reveal">
-                        <h3>Persönlich</h3>
-                        <p>Sie sprechen direkt mit den Menschen, die Ihre Website gestalten und entwickeln: kein Callcenter, keine Warteschleife.</p>
-                    </div>
-                    <div class="card card--dark card--flat reveal">
-                        <h3>Bodenständig</h3>
-                        <p>Wir sind eine kleine Berliner Agentur mit klarer Haltung: ehrliche Beratung statt Verkaufsdruck, verständliche Sprache statt Fachchinesisch. So arbeiten wir seit dem ersten Tag.</p>
                     </div>
                 </div>
             </div>
@@ -389,7 +414,7 @@
                         <div><p>Dann entstehen Ihnen keinerlei Kosten oder Verpflichtungen. Sie können das Angebot ohne Begründung ablehnen. Ein Vertrag wird erst geschlossen, wenn Sie sich aktiv für die Umsetzung entscheiden.</p></div>
                     </details>
                     <details>
-                        <summary>Warum bietet vivenna das kostenlos an?</summary>
+                        <summary>Warum bietet vivenna das Design kostenlos an?</summary>
                         <div><p>Weil wir überzeugt sind, dass gute Arbeit für sich spricht. Statt Sie mit Verkaufsversprechen zu überzeugen, zeigen wir Ihnen das Ergebnis vorab. Wir gewinnen dadurch nur Kundinnen und Kunden, die wirklich zufrieden sind, davon leben wir langfristig.</p></div>
                     </details>
                     <details>
@@ -439,6 +464,9 @@
                                 <input type="tel" id="f-telefon" name="telefon" autocomplete="tel" maxlength="30" required>
                                 <span class="error-message"></span>
                             </div>
+                            <details class="form-more form-field--full">
+                                <summary>Weitere Angaben <span class="optional">(optional)</span></summary>
+                                <div class="form-more__body">
                             <div class="form-field form-field--full">
                                 <label for="f-website">Ihre aktuelle Website <span class="optional">(optional)</span></label>
                                 <input type="text" id="f-website" name="website" autocomplete="url" placeholder="z. B. www.ihre-praxis.de" maxlength="100">
@@ -458,6 +486,8 @@
                                     <label class="choice-chip"><input type="checkbox" name="erreichbarkeit" value="Abends"><span>Abends</span></label>
                                 </div>
                             </div>
+                                </div>
+                            </details>
                             <div class="form-field form-field--full">
                                 <label class="form-consent">
                                     <input type="checkbox" name="agb" required>
@@ -471,6 +501,7 @@
                         </div>
                         <div class="form-status" role="alert"></div>
                         <p class="form-note">Unverbindlich · Kein Newsletter · Ihre Daten werden nur zur Kontaktaufnahme genutzt</p>
+                        <p class="form-call">Lieber kurz telefonieren? <a href="tel:+4915233565447">+49 152 33565447</a></p>
                     </form>
                 </div>
             </div>
@@ -530,7 +561,8 @@
         <a href="#anfrage" class="btn btn--primary">Kostenloses Design sichern</a>
     </div>
 
-    <script src="/js/site.js?v=8" defer></script>
-    <script defer src="/cookie-consent.js?v=2"></script>
+    <script src="/js/startseite.js?v=2" defer></script>
+    <script src="/js/site.js?v=9" defer></script>
+    <script defer src="/cookie-consent.js?v=4"></script>
 </body>
 </html>
