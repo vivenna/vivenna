@@ -32,7 +32,6 @@
 .sr-hero-dots button[aria-current="true"] i { transform: scaleX(1); }
 /* Läuft der Wechsel automatisch, füllt sich der aktive Balken bis zum nächsten Projekt */
 .is-autoplay .sr-hero-dots button[aria-current="true"] i { animation: srFill 4.5s linear forwards; }
-.is-autoplay.is-paused .sr-hero-dots button[aria-current="true"] i { animation-play-state: paused; }
 @keyframes srFill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
 /* Showcase direkt nach den Fakten */

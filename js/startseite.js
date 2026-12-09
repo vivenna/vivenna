@@ -1,5 +1,6 @@
 /* Startseite: Hero-Browser wechselt zwischen den echten Projekten.
-   Den Takt gibt der Füllbalken vor: Ist seine CSS-Animation durch, folgt das nächste Projekt. */
+   Den Takt gibt der Füllbalken vor: Ist seine CSS-Animation durch, folgt das nächste Projekt.
+   Sobald jemand selbst ein Projekt wählt, bleibt der Wechsel dauerhaft aus. */
 (function () {
     var root = document.querySelector('[data-showcase]');
     if (!root) return;
@@ -27,13 +28,15 @@
     }
 
     root.addEventListener('animationend', function (e) {
-        if (e.animationName === 'srFill') show(i + 1);
+        if (e.animationName === 'srFill' && root.classList.contains('is-autoplay')) show(i + 1);
     });
-    dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); }); });
-
-    /* Nur mit der Maus anhalten: Beim Antippen bliebe die Pause sonst hängen */
-    root.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') root.classList.add('is-paused'); });
-    root.addEventListener('pointerleave', function () { root.classList.remove('is-paused'); });
+    dots.forEach(function (d, k) {
+        d.addEventListener('click', function () {
+            /* Eigene Auswahl: Wechsel stoppt, der gewählte Balken bleibt ganz gefüllt */
+            root.classList.remove('is-autoplay');
+            show(k);
+        });
+    });
 
     show(0);
 })();
