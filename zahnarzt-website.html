@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="/js/tracking.js?v=1"></script>
+    <script src="/js/tracking.js?v=2"></script>
     <title>Zahnarzt-Website erstellen lassen: Design kostenlos | vivenna</title>
     <meta name="description" content="Website für Ihre Zahnarztpraxis: Wir gestalten das komplette Design kostenlos – Sie entscheiden erst danach. DSGVO-konform, mit Online-Terminanfrage.">
     <meta name="author" content="vivenna">
@@ -20,7 +20,7 @@
     <meta name="twitter:image" content="https://vivenna-it.de/assets/logo.webp">
     <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96">
     <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
-    <link rel="stylesheet" href="/css/site.css?v=17">
+    <link rel="stylesheet" href="/css/site.css?v=18">
     <link rel="stylesheet" href="/css/landing.css?v=2">
     <script type="application/ld+json">
     {
@@ -238,6 +238,30 @@
             </div>
         </section>
 
+        <!-- Über uns -->
+        <section class="section section--dark">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Über vivenna</span>
+                    <h2>Eine Berliner Agentur, die nur eines macht: Websites für Arztpraxen</h2>
+                </div>
+                <div class="grid grid--3">
+                    <div class="card card--dark card--flat reveal">
+                        <h3>Spezialisiert</h3>
+                        <p>Wir bauen ausschließlich Websites für Praxen. Wir kennen die Anforderungen an Datenschutz, Berufsrecht und Patientenkommunikation.</p>
+                    </div>
+                    <div class="card card--dark card--flat reveal">
+                        <h3>Persönlich</h3>
+                        <p>Sie sprechen direkt mit den Menschen, die Ihre Website gestalten und entwickeln – kein Callcenter, keine Warteschleife.</p>
+                    </div>
+                    <div class="card card--dark card--flat reveal">
+                        <h3>Bodenständig</h3>
+                        <p>Wir sind eine kleine Berliner Agentur mit klarer Haltung: ehrliche Beratung statt Verkaufsdruck, verständliche Sprache statt Fachchinesisch. So arbeiten wir seit dem ersten Tag.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Warum -->
         <section class="section">
             <div class="container">
@@ -404,7 +428,6 @@
                         <p>Das funktioniert für uns, weil die meisten Praxen vom Ergebnis überzeugt sind – und weil wir nur Kundinnen und Kunden gewinnen wollen, die wirklich hinter ihrer Website stehen.</p>
                     </div>
                     <div class="offer-box reveal">
-                        <span class="offer-box__badge">Zeitlich begrenztes Angebot</span>
                         <h3>Kostenloses Website-Design für Ihre Zahnarztpraxis</h3>
                         <ul class="checklist">
                             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Komplettes Design in Figma / Canva</strong></div></li>
@@ -413,30 +436,6 @@
                         </ul>
                         <p class="availability"><span class="dot" aria-hidden="true"></span>Maximal 5 neue Praxen pro Monat</p>
                         <a href="#anfrage" class="btn btn--primary btn--block btn--lg">Jetzt 30-Min-Gespräch anfragen</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Über uns -->
-        <section class="section section--dark">
-            <div class="container">
-                <div class="section-head">
-                    <span class="eyebrow">Über vivenna</span>
-                    <h2>Eine Berliner Agentur, die nur eines macht: Websites für Arztpraxen</h2>
-                </div>
-                <div class="grid grid--3">
-                    <div class="card card--dark card--flat reveal">
-                        <h3>Spezialisiert</h3>
-                        <p>Wir bauen ausschließlich Websites für Praxen. Wir kennen die Anforderungen an Datenschutz, Berufsrecht und Patientenkommunikation.</p>
-                    </div>
-                    <div class="card card--dark card--flat reveal">
-                        <h3>Persönlich</h3>
-                        <p>Sie sprechen direkt mit den Menschen, die Ihre Website gestalten und entwickeln – kein Callcenter, keine Warteschleife.</p>
-                    </div>
-                    <div class="card card--dark card--flat reveal">
-                        <h3>Bodenständig</h3>
-                        <p>Wir sind eine kleine Berliner Agentur mit klarer Haltung: ehrliche Beratung statt Verkaufsdruck, verständliche Sprache statt Fachchinesisch. So arbeiten wir seit dem ersten Tag.</p>
                     </div>
                 </div>
             </div>
@@ -517,6 +516,9 @@
                                 <input type="tel" id="f-telefon" name="telefon" autocomplete="tel" maxlength="30" required>
                                 <span class="error-message"></span>
                             </div>
+                            <details class="form-more form-field--full">
+                                <summary>Weitere Angaben <span class="optional">(optional)</span></summary>
+                                <div class="form-more__body">
                             <div class="form-field form-field--full">
                                 <label for="f-website">Ihre aktuelle Website <span class="optional">(optional)</span></label>
                                 <input type="text" id="f-website" name="website" autocomplete="url" placeholder="z. B. www.ihre-praxis.de" maxlength="100">
@@ -536,6 +538,8 @@
                                     <label class="choice-chip"><input type="checkbox" name="erreichbarkeit" value="Abends"><span>Abends</span></label>
                                 </div>
                             </div>
+                                </div>
+                            </details>
                             <div class="form-field form-field--full">
                                 <label class="form-consent">
                                     <input type="checkbox" name="agb" required>
@@ -549,6 +553,7 @@
                         </div>
                         <div class="form-status" role="alert"></div>
                         <p class="form-note">Unverbindlich · Kein Newsletter · Ihre Daten werden nur zur Kontaktaufnahme genutzt</p>
+                        <p class="form-call">Lieber kurz telefonieren? <a href="tel:+4915233565447">+49 152 33565447</a></p>
                     </form>
                 </div>
 
@@ -609,7 +614,7 @@
         <a href="#anfrage" class="btn btn--primary">Kostenloses Design sichern</a>
     </div>
 
-    <script src="/js/site.js?v=8" defer></script>
-    <script defer src="/cookie-consent.js?v=2"></script>
+    <script src="/js/site.js?v=9" defer></script>
+    <script defer src="/cookie-consent.js?v=3"></script>
 </body>
 </html>
